@@ -1,0 +1,112 @@
+body{
+    padding-top: 80px;
+    padding-left: 80px;
+}
+.search {display: block;}
+
+.headers{
+    display: flex;
+    background-color: white;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 58px;
+    align-items: center;
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    border-bottom: 1px solid #a4a4a4;
+    z-index: 10;
+}
+.left-section{
+    display: flex;
+    align-items: center;
+}
+.middle-section{
+    flex: 1;
+    margin-left:75px; 
+    margin-right: 35px;
+    max-width: 661px;
+    display: flex;
+    align-items: center;
+}
+
+.right-section{
+    display:  flex; 
+
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    flex-shrink: 0;
+    
+}
+.hamburger-menu{
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+.youtube-logo{
+    height: 20px;
+}
+.search-button{
+    height: 40px;
+    width: 52px;
+}
+.video-search-button{
+    height: 40px;
+    width: 40px;
+}
+.search-bar{
+    flex: 1;
+    height: 36px;
+    width: 0;
+    padding-left: 10px;
+    font-size: 16px;
+    border-width:1px;
+    border-style: solid;
+    border-color: #afafaf;
+    border-radius: 2px;
+    box-shadow: inset 1px 2px 5px rgda(0,0,0,0.05)
+}
+.search-bar::placeholder{
+    font-family: roboto arial;
+    font-size: 16px; 
+}
+
+.search-button{
+    height: 40px;
+    width: 60px;
+    background-color: white;    
+    border: 1px solid rgb(192, 188, 188);
+    margin-left: -1px;
+}
+.search-icon{
+    height: 25px;
+    margin-top: 4px;
+}
+.video-search-button{
+    background-color: white;
+    border: none;
+    margin-left: 4px;     
+}
+.voice-search-icon{
+    height: 23px;
+    display: flex;
+    align-items: center;
+}
+
+
+.upload-video{
+    height: 27px;
+}
+.youtube-apps{
+    height: 24px;
+}
+.notifications{
+    height:  26px;
+}
+.profile-pic{
+    height: 34px;
+    border-radius: 45%;
+    margin-right:20px ;
+}

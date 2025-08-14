@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        /* .example{} is class selector 
+            :hover is pseud-class used to change onCursor
+            :active is pseudo class used to change onClick
+        transition is used to smoothing the hovers values are " property time" */
+        /* for shadows for the buttons we use box-shadow property values right bottom darkness and we will use rgba(0,0,0,darkness)*/
+
+        .subscribe-button{
+            background-color:rgb(255, 0, 0);
+            color:aliceblue;
+            border: none;
+            margin-right: 8px;
+            margin-left:10px;
+            padding-top:10px;
+            padding-bottom:10px;
+            padding-left:12px;
+            padding-right :12px;
+            border-radius:2px ;
+            cursor: pointer;
+            /*transition is used to smoothing the hovers values are " property time" */
+            transition: opacity 0.15s;
+            vertical-align: top;
+            
+        }
+        .join-button{
+            background-color: whitesmoke;
+            border-color: rgb(48, 128, 190);
+            border-style: solid;
+            border-width:1px;
+            color:rgb(48, 128, 190);
+            margin-left: 8px;
+            margin-right: 8px;
+            border-radius: 2px;
+            cursor: pointer;
+            margin-left:8px;
+            transition: background-color 0.5s,color 0.4s;
+            padding:9px;
+            padding-left: 13px;
+            padding-right: 13px;
+            vertical-align: top;
+        }
+        .tweet{
+            background-color: rgb(6, 137, 219);
+            color: rgb(255, 255, 255);
+            margin-left: 8px;
+            margin-right: 4px;
+            padding: 10px;
+            padding-top:8.5px;
+            padding-bottom: 8.5px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 15px;
+            border:none;
+            cursor: pointer;
+            margin-right: 12PX;
+            /* for shadows for the buttons we use box-shadow property values right bottom darkness and we will use rgba(0,0,0,darkness)*/
+            transition: box-shadow 0.5s;
+            vertical-align: top;
+            text-align: center;
+        }
+        .request{
+            background-color: black;
+            color: white;
+            height: 36px;
+            width: 109px;
+            cursor: pointer;
+            border: solid;
+            transition: opacity 0.6s;
+        }
+        .request:hover{
+            opacity: 0.6;
+        }
+        .cart{
+            background-color: rgb(255, 216, 20);
+            color:black;
+            height: 25px;
+            width: 130px;
+            border:none;
+            border-radius:14.8em;
+            font-size: 10px;
+            cursor: pointer;
+            transition:background-color 1s;
+        }
+        .cart:hover{
+            background-color:rgb(249, 249, 68);
+            
+        }
+        .signup{
+            background-color: rgb(46,164,79);
+            color: white;
+            height: 28px;
+            width:75px;
+            font-size: 10px;
+            font-weight: bold;
+            border:none;
+            border-radius: 3px;
+            transition: box-shadow 0.6s;
+        }
+        .signup:hover{
+            box-shadow: 10px 10px 10px rgba(0,0,0,0.75)
+        }
+        .getStarted{
+            background-color: rgb(121,82,179) ;
+            color:white;
+            height: 36px;
+            width: 86px;
+            border-radius: 3px;
+            font-size:11px;
+            margin-left:4px;
+            border:none;
+            margin-top: 10px;
+            margin-left :5px;
+            transition:opacity 1s;
+        }
+        .getStarted:hover{
+            opacity:0.6;
+        }
+        .download{
+            background-color: aliceblue;
+            color: rgb(108,117,125);
+            height:36px;
+            width: 75px;
+            border-radius: 3px;
+            border-color:black;
+            border-style: solid;
+            border-width:1px;
+            margin-left: 5px;
+            border-color: rgb(108,117,125);
+            transition:background-color 0.6s,color 0.8s;
+        }
+        .download:hover{
+            background-color:  rgb(108,117,125);
+            color: white;
+        }
+        .apply{
+            background-color: rgb(10,102,194);
+            color: white;
+            height:30px;
+            width:210px;
+            border-radius: 10px;
+            border: none;
+            font-weight: bold;
+            text-align: center;
+            margin:4px;
+            transition:opacity 0.8s;
+        }
+        .apply:hover{
+            opacity: 0.6;
+        }
+        .save{
+            background-color: aliceblue;
+            height: 35px;
+            width: 65px;
+            color: rgb(72, 117, 220);
+            border-radius: 16px;
+            border-style: solid;
+            border-width: 1px;
+            border-color:rgb(72, 117, 220);
+            transition: background-color 0.8s,color 0.8s;
+        }
+        .save:hover{
+            background-color: rgb(72, 117, 220);
+            color:aliceblue;
+        }
+        /*when the cursor is on the button the the properties will be applied*/
+        .subscribe-button:hover{ 
+            background-color: green;
+            opacity:0.6;
+        }
+        .subscribe-button:active{
+            opacity:0.5;
+        }
+        .join-button:hover{
+            background-color:rgb(48, 128, 190);
+            color:rgb(255, 255, 255);
+        }
+        .tweet:hover{
+            background-color: white;
+            color:rgb(76, 147, 223);
+            border-style:solid;
+            border-width:1px;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.75);
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <button class="subscribe-button">SUBSCRIBE</button>
+    <button class="join-button">JOIN</button>
+    <button class="tweet">Tweet</button>
+    <button class="request">Request Now</button>
+    <button class="cart">Add to Cart</button>
+    <button class="signup">Sign up</button><br>
+    <button class="getStarted">Get started</button>
+    <button class="download">Download</button><br>
+    <button class="apply">Apply on company website</button>
+    <button class="save">Save</button>
+</body>
+</html>

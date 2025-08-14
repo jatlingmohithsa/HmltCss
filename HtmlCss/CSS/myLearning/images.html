@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Images</title>
+        <style>
+            .cat1 {
+                vertical-align: top;
+                border-radius: 6px;
+            }
+            .cat2 {
+                vertical-align: top;
+                border-radius: 50%;
+            }
+            .cat3 {
+                object-fit: cover;
+                width: 230px;
+                height: 230px;
+            }
+            .exe1 {
+                color: while;
+                padding: 4px;
+                border-radius: 5px;
+                border-color: #8e8e8e;
+                border-width: 1px;
+            }
+            .search1 {
+                padding: 4px;
+                padding-left: 20px;
+                padding-right: 200px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+                border-radius: 8px;
+                border: -3px solid transparent;
+                width: 57%;
+            }
+            .email {
+                font-family: arial;
+                font-size: 14px;
+                margin: 0;
+                color: #4a4a4a;
+            }
+            .div1 {
+                font-family: arial;
+            }
+            .txt {
+                width: 5cm;
+                border-radius: 3px;
+                border: 1px solid black;
+            }
+            .dis {
+                font-size: 9px;
+                color: #696969;
+            }
+            .join {
+                background-color: #6e72b9;
+                color: beige;
+                padding: 62px;
+                padding-top: 8px;
+                padding-bottom: 8px;
+                border-radius: 23px;
+                border: 1px solid #1930fe;
+            }
+            .xyz {
+                align-content: center;
+            }
+            .img {
+                width: 73px;
+                border-radius: 50%;
+                margin-left: 0;
+            }
+            .tweet-container {
+                display: flex;
+                align-items: center;
+                padding: 10px;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                background-color: #fff;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+                width: 450px; /* Adjust width as needed */
+            }
+
+            .img {
+                width: 40px; /* Adjust avatar size */
+                height: 40px; /* Adjust avatar size */
+                border-radius: 50%; /* Makes it circular */
+                margin-right: 15px;
+                object-fit: cover; /* Ensures the image covers the area without distortion */
+            }
+
+            .txt2 {
+                flex-grow: 1; /* Allows the text to take up available space */
+                color: #657786; /* Twitter-like placeholder color */
+                font-size: 1em;
+                margin: 0; /* Remove default paragraph margin */
+                white-space: nowrap; /* Prevents text from wrapping */
+                overflow: hidden; /* Hides overflowing text */
+                text-overflow: ellipsis; /* Adds ellipsis for overflowing text */
+            }
+
+            .tweet {
+                background-color: #1da1f2; /* Twitter blue */
+                color: white;
+                border: none;
+                border-radius: 20px; /* Pill shape */
+                padding: 8px 18px;
+                font-size: 0.9em;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background-color 0.2s;
+            }
+
+            .tweet:hover {
+                background-color: #0d8ddb; /* Darker blue on hover */
+            }
+        </style>
+    </head>
+    <body>
+        <img class="cat1" src="cat.jpg" />
+        <img class="cat2" src="cat.jpg" />
+        <img class="cat3" src="cat.jpg" /><br />
+        <input type="text" class="exe1" placeholder="Search" />
+        <hr />
+        <input type="text" class="search1" placeholder="Search Google or type a  URL" />
+        <hr />
+
+        <p class="email">Email</p>
+        <div class="div1">
+            <input type="text" class="txt" />
+            <p class="dis">By clicking Agree & Join agree to the Privacy Policy</p>
+            <button class="join">Agree & Join</button>
+        </div>
+        <hr />
+        <div class="tweet-container">
+            <img src="cat.jpg" alt="cat" class="img" />
+            <p class="txt2">What's happening?</p>
+            <button class="tweet">Tweet</button>
+        </div>
+    </body>
+</html>

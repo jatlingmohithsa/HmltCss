@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="CSS/txt-exices.css">
+        <style>
+            .tahoma {
+                font-size: large;
+                font-weight: bold;
+                font-family: tahoma;
+            }
+            .bigger-font {
+                font-weight: bold;
+                font-size: 30px;
+                vertical-align: top;
+                margin: 0;
+            }
+            .italic {
+                color: red;
+                font-family: arial;
+                font-style: italic;
+                margin: 0;
+            }
+            .title {
+                font-family: tahoma;
+                font-size: larger;
+                font-weight: bold;
+                margin: 0;
+            }
+            .typo {
+                font-family: arial;
+                font-size: small;
+                margin: 0;
+                color: #696969;
+                margin-bottom: 10px;
+            }
+            .discription {
+                font-family: Arial;
+                font-size: 16px;
+                width: 240px;
+                line-height: 1.1;
+                margin-top: 24px;
+                margin-bottom: 18px;
+            }
+            .getStarted {
+                background-color: green;
+                color: aliceblue;
+                font-family: arial;
+                font-style: tahoma;
+                padding: 9px;
+                padding-left: 18px;
+                padding-right: 18px;
+                border-radius: 6px;
+                border: none;
+                transition: box-shadow 0.5s;
+            }
+            .getStarted:hover {
+                box-shadow: 5px 4px 4px black;
+            }
+            .div3 {
+                text-align: center;
+            }
+            .main {
+                font-family: arial;
+                font-size: 44px;
+                font-weight: bold;
+                margin: 0;
+            }
+            .submain {
+                font-family: arial;
+                font-size: small;
+            }
+            .link {
+                font-family: arial;
+                font-size: small;
+                color: rgba(20, 73, 151, 0.87);
+                cursor: pointer;
+                transition: underline;
+            }
+            .link:hover {
+                text-decoration: underline;
+            }
+            .div4 {
+                text-align: center;
+            }
+            .new {
+                color: red;
+                font-family: arial;
+                font-size: smaller;
+                margin: 0;
+            }
+            .dive {
+                font-family: arial;
+                font-weight: bold;
+                font-size: large;
+                margin: 0;
+            }
+            .spec {
+                font-family: arial;
+                font-size: 27px;
+                margin: 0;
+                font-weight: bold;
+                font-style: tahoma;
+            }
+            .cost {
+                margin-top: 3px;
+                margin-bottom: 11px;
+                color: #545454;
+                font-family: arial;
+                font-size: smaller;
+            }
+            .buy {
+                background-color: #205cf3;
+                color: aliceblue;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                padding-left: 13px;
+                padding-right: 13px;
+                border: none;
+                border-radius: 11px;
+                text-align: center;
+                font-family: arial;
+                font-size: smaller;
+            }
+            .stock-card {
+                background-color: #fff;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                padding: 20px;
+                text-align: left;
+                width: 300px; /* Adjust width as needed */
+            }
+
+            .main-price {
+                font-size: 2.5em; /* Adjust size as needed */
+                font-weight: bold;
+                color: #333;
+                display: inline-block;
+                vertical-align: middle;
+            }
+
+            .currency {
+                font-size: 1.2em; /* Adjust size as needed */
+                color: #777;
+                display: inline-block;
+                vertical-align: middle;
+                margin-left: 5px;
+            }
+
+            .today-change {
+                font-size: 1.1em; /* Adjust size as needed */
+                margin-top: 10px;
+                color: #228b22; /* Green for positive change */
+            }
+
+            .today-change.negative {
+                color: #ff0000; /* Red for negative change, if applicable */
+            }
+
+            .after-hours {
+                font-size: 1em; /* Adjust size as needed */
+                margin-top: 10px;
+                color: #555;
+            }
+
+            .after-hours-value {
+                font-weight: bold;
+            }
+
+            .after-hours-change {
+                margin-left: 5px;
+                font-weight: bold;
+            }
+
+            .after-hours-change.positive {
+                color: #228b22; /* Green for positive change */
+            }
+
+            .after-hours-change.negative {
+                color: #ff0000; /* Red for negative change */
+            }
+        </style>
+    </head>
+    <body>
+        <p class="tahoma">This is Tahoma Font</p>
+        <hr />
+        <div class="div1">
+            <p class="bigger-font">Biggest Deals of the Year!</p>
+            <p class="italic">Slaes end Tuesday</p>
+            <hr />
+        </div>
+        <div class="div2">
+            <p class="title">Html CSS Coursee</p>
+            <p class="typo">Biginner to pro</p>
+            <p class="discription">In this course, we'll learn the skills you need to a developer.</p>
+            <button class="getStarted">Get Started</button>
+        </div>
+        <hr />
+        <div class="div3">
+            <p class="main">Shopping for your business?</p>
+            <p class="submain">See hoe Apple at Work can help.</p>
+            <p class="link">Learn more &#62;</p>
+        </div>
+        <hr />
+        <div class="div4">
+            <p class="new">New</p>
+            <p class="dive">MacBook Pro</p>
+            <p class="spec">Superchareged for pros.</p>
+            <p class="cost">Form &#36;1999</p>
+            <button class="buy">Buy</button>
+        </div>
+        <hr />
+        <div class="stock-card">
+            <div>
+                <span class="main-price">1,049.61</span>
+                <span class="currency">USD</span>
+            </div>
+            <div class="today-change">+18.05 (1.75%) today</div>
+            <div class="after-hours">
+                After hours <span class="after-hours-value">1,048.00</span>
+                <span class="after-hours-change negative">-1.61 (0.15%)</span>
+            </div>
+        </div>
+    </body>
+</html>

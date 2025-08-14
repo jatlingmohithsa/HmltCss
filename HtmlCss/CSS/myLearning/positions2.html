@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <style>
+            p{
+                font-family: roboto;
+                margin: 0;
+                padding: 0;
+            }
+            .body{
+                background-color:lightcoral;
+            }
+            .main{
+                display: flex;
+                flex-direction: row;
+                height: 230px;
+                width: 224px;
+            }
+            .cat{
+                width: 39px;
+                border-radius: 80%;
+                margin-bottom: 10px;
+            }
+            .groups{
+                background-color: #454545;
+                display: flex;
+                flex-direction: column;
+                padding: 12px;
+                width: 120px;
+            }
+            .fsidebar{
+                background-color: #2c2c2c;
+                display: inline-flex;
+                flex-direction: column;
+                padding: 8px;
+                padding-top:15px; 
+            }
+            .info{
+               display: flex;
+                justify-content: space-between;
+                font-size: samll;
+                font-weight: bold;
+                margin-bottom: 9px;
+                color: #cecece;
+                font-family: Arial, Helvetica, sans-serif;
+                
+            }
+            .titles{
+                margin-bottom: 10px;
+                color: #969696;
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 12px;
+            }
+            
+        </style>
+    </head>
+    <body>
+       <div style="display: flex;align-items: center;justify-content:space-between;padding-left: 25px;padding-right: 25px;border: 2px solid gray;">
+            <div style="width: 134px;">
+                <div style="display: flex;align-items: center;justify-content:space-evenly;">
+                    <img src="cat.jpg" alt="" style="height: 30px;border-radius: 50%">
+                    <p>Oliver Cat</p>
+                </div>
+                </div>
+                <div>
+                <button style="
+                background-color: rgb(82, 90, 179);
+                color:white;
+                height: 36px;
+                width: 86px;
+                border-radius: 3px;
+                font-size:11px;
+                border:none;
+                transition:opacity 1s;
+                ">Add friends</button>
+                <button style="
+                background-color: rgb(217, 217, 217) ;
+                color:#000000;
+                height: 36px;
+                width: 86px;
+                border-radius: 3px;
+                font-size:11px;
+                border:1px solid gray;
+                border-radius: 4px;
+                transition:opacity 1s;
+                ">Message</button>
+            </div>
+        </div>
+        
+        <div class="main">
+                <div class="fsidebar">
+                    <img src="cat.jpg" alt="" class="cat">
+                    <img src="cat.jpg" alt="" class="cat">
+                    <img src="cat.jpg" alt="" class="cat">
+                </div>
+                <div class="groups">
+                    <div class="info">
+                        <p>INFO</p>
+                        <p>+</p>
+                    </div>
+                    <div class="subs">
+                        <p class="titles"># new-video</p>
+                        <p class="titles"># update</p>
+                        <p class="titles"># faq</p>
+                    </div>
+                </div>
+            </div>
+        
+    </body>
+</html>
